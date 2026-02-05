@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: url("images/bg1.avif")
+              no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Box */
+.todo-container {
+  width: 500px;
+  min-height: 30px;
+  background:
+    url("https://images.unsplash.com/photo-1502741338009-cac2772e18bc")
+    no-repeat center/cover,
+    rgba(255, 245, 248, 0.94);
+  background-blend-mode: overlay;
+  padding: 28px;
+  border-radius: 22px;
+  box-shadow: 0 15px 35px rgba(173, 0, 52, 0.25);
+}
+
+.todo-container h2 {
+  text-align: center;
+  color: #b1123f;
+  margin-bottom: 22px;
+}
+
+/* Input */
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #f2b3c7;
+}
+
+.input-box input:focus {
+  outline: none;
+  border-color: #c9184a;
+}
+
+.input-box button {
+  padding: 12px 18px;
+  background: linear-gradient(135deg, #ff4d6d, #c9184a);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.input-box button:hover {
+  opacity: 0.9;
+}
+
+/* Task List */
+ul {
+  list-style: none;
+  margin-top: 25px;
+}
+
+li {
+  background:
+    url("https://i.imgur.com/4ZQZQ9k.png") no-repeat right 12px center,
+    #ffe5ec;
+  background-size: 34px;
+  margin-bottom: 12px;
+  padding: 14px 50px 14px 14px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+li span {
+  cursor: pointer;
+  color: #7a102f;
+  font-weight: 500;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: #b5838d;
+}
+
+/* Icons */
+.actions i {
+  margin-left: 10px;
+  cursor: pointer;
+  color: #c9184a;
+}
+
+.actions i:hover {
+  color: #6a040f;
+}
